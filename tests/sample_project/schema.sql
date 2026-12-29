@@ -1,0 +1,9 @@
+CREATE TABLE users (
+  id INT PRIMARY KEY,
+  email VARCHAR(190)
+);
+CREATE TABLE orders (
+  id INT PRIMARY KEY,
+  user_id INT,
+  FOREIGN KEY (user_id) REFERENCES users(id)
+);

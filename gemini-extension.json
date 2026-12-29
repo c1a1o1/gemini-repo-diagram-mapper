@@ -1,0 +1,6 @@
+{
+  "name": "gemini-repo-diagram-mapper",
+  "version": "1.0.0",
+  "description": "Scan Python/JS/TS/SQL codebases into Mermaid flowchart and ER diagrams for Gemini CLI.",
+  "contextFileName": "README.md"
+}
