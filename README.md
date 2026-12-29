@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Validator](https://img.shields.io/badge/self--test-python%20scripts%2Fvalidate.py-blue)](#verify)
+[![Directory](https://img.shields.io/badge/Directory-freegeminiskills.top-2563eb)](https://www.freegeminiskills.top)
 
 A **Gemini CLI extension** that turns any codebase and SQL schema into clean **Mermaid `flowchart LR` + `erDiagram`** architecture maps using a zero-dependency Python scanner (`scripts/repo_to_mermaid.py`), saving massive context tokens on onboarding and reviews.
 
@@ -19,3 +20,11 @@ Or run locally:
 python3 scripts/repo_to_mermaid.py tests/sample_project
 python3 scripts/validate.py
 ```
+
+## Live Setup Guide, Interactive Tools & More
+
+- **Setup Guide & Overview**: [Free Gemini Skills — gemini-repo-diagram-mapper](https://www.freegeminiskills.top/category/long-context-repo)
+- **Browse Category**: [Long-Context & Repo on Free Gemini Skills](https://www.freegeminiskills.top/category/long-context-repo)
+- **Free Interactive Tools**: [Token Calculator, Config Generator & Quota Reset Estimator](https://www.freegeminiskills.top/tools)
+- **Guides & Playbooks**: [Practical setup guides on Free Gemini Skills](https://www.freegeminiskills.top/guides)
+- **Submit or Request Custom Work**: [Submit a skill](https://www.freegeminiskills.top/submit) · [Custom engineering & integrations](https://www.freegeminiskills.top/custom-dev)
