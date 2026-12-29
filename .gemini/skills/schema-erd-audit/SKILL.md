@@ -10,4 +10,4 @@ description: Inspect generated Mermaid ER diagrams for missing foreign keys, orp
 3. Confirm monetary/status tables store immutable audit timestamps and explicit idempotency keys.
 
 ---
-*Reference & setup guide: [Free Gemini Skills](https://www.freegeminiskills.top/category/long-context-repo)*
+*Reference & setup guide: [Free Gemini Skills](https://www.freegeminiskills.top/tool/gemini-schema-erd-audit-skill)*

@@ -23,7 +23,7 @@ python3 scripts/validate.py
 
 ## Live Setup Guide, Interactive Tools & More
 
-- **Setup Guide & Overview**: [Free Gemini Skills — gemini-repo-diagram-mapper](https://www.freegeminiskills.top/category/long-context-repo)
+- **Setup Guide & Overview**: [Free Gemini Skills — gemini-repo-diagram-mapper](https://www.freegeminiskills.top/tool/gemini-repo-diagram-mapper)
 - **Browse Category**: [Long-Context & Repo on Free Gemini Skills](https://www.freegeminiskills.top/category/long-context-repo)
 - **Free Interactive Tools**: [Token Calculator, Config Generator & Quota Reset Estimator](https://www.freegeminiskills.top/tools)
 - **Guides & Playbooks**: [Practical setup guides on Free Gemini Skills](https://www.freegeminiskills.top/guides)

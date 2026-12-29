@@ -10,4 +10,4 @@ description: Generate a concise one-page architecture brief with Mermaid flowcha
 3. Highlight coupling hotspots and any circular dependency risks observed in the graph.
 
 ---
-*Reference & setup guide: [Free Gemini Skills](https://www.freegeminiskills.top/category/long-context-repo)*
+*Reference & setup guide: [Free Gemini Skills](https://www.freegeminiskills.top/tool/gemini-repo-diagram-mapper)*
